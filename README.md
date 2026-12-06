@@ -26,6 +26,8 @@ I wanted to max out the RAM, but I waited too long and RAM prices shot up and ev
 
 Normally I buy Seasonic, but I couldn't find a SFX form factor, so I went with Corsair, which is 80 PLUS® Platinum Certified High Performance. High efficiency means less fan noise.
 
+The Noctua fans came with a Y splitter, so I didn't need to buy one. I used screws to mount the fans instead of the anti-vibration mounts.
+
 *Hard Drives*
 
 Backblaze reports the failure rates of HGST, Seagate, Toshiba, and WDC hard drives[^3]. Historically, hard drive failures would follow a bathtub curve. They either fail earlier or fail late. Now it is somewhat different[^4].
@@ -65,7 +67,7 @@ Backblaze reports the failure rates of HGST, Seagate, Toshiba, and WDC hard driv
 *Other*
 1. Plug in power connector for SATA
 11. Plug in ATX power connector to backpanel.
-12. Plug in fans.
+12. Plug in fans using the Y splitter that came with the Noctua fans.
 13. Screw back panel back in with thumbscrews.
 14. Turn on the power supply since the case will be enclosed.
 15. Screw top back on with 4 screws using supplied hex wrench.
